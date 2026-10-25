@@ -3,7 +3,7 @@
 Claude Code skills for designing or reviewing a data architecture.
 
 [![ci](https://github.com/koprjaa/da-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/koprjaa/da-skills/actions/workflows/ci.yml)
-![license](https://img.shields.io/badge/license-MIT-A31F34?style=flat-square)
+![license](https://img.shields.io/badge/license-AGPL--3.0-A31F34?style=flat-square)
 
 Based on the course 4IT419 Data Solution Architectures at Prague University of Economics and Business.
 
@@ -54,4 +54,4 @@ Data quality steps use [dq-skills](https://github.com/koprjaa/dq-skills), so ins
 
 ## License
 
-[MIT](LICENSE). The `da-dv-*` skills are Apache 2.0, see [NOTICE](NOTICE).
+[AGPL-3.0-or-later](LICENSE). The `da-dv-*` skills are Apache 2.0, see [NOTICE](NOTICE).

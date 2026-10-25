@@ -1,5 +1,5 @@
 da-skills
-Copyright 2026 Jan Alexandr Kopřiva. Licensed under the MIT License (LICENSE), except as noted below.
+Copyright 2026 Jan Alexandr Kopřiva. Licensed under the GNU AGPL-3.0-or-later (LICENSE), except as noted below.
 
 The skills da-dv-config, da-dv-build, da-dv-test, da-dv-troubleshoot and da-dv-rehash are adapted from
 datavault4dbt Agent Skills (https://github.com/ScalefreeCOM/datavault4dbt-agent-skills), commit 578a053,
