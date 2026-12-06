@@ -1,6 +1,6 @@
 ---
 name: da-dv-troubleshoot
-description: Diagnoses common datavault4dbt failures: satellites capturing too many or too few rows, multi-source high-water-mark issues, ghost-record/datatype errors, and YAML-metadata compile errors. Use when a datavault4dbt model errors on compile or run, a satellite detects the wrong number of changes, or a hub/link/satellite loads nothing or duplicates. Data Vault branch of the da-skills pipeline, on demand while running da-dv-build. Keywords: datavault4dbt, dbt error, satellite duplicates, high-water mark, ghost record, compile error.
+description: "Diagnoses common datavault4dbt failures: satellites capturing too many or too few rows, multi-source high-water-mark issues, ghost-record/datatype errors, and YAML-metadata compile errors. Use when a datavault4dbt model errors on compile or run, a satellite detects the wrong number of changes, or a hub/link/satellite loads nothing or duplicates. Data Vault branch of the da-skills pipeline, on demand while running da-dv-build. Keywords: datavault4dbt, dbt error, satellite duplicates, high-water mark, ghost record, compile error."
 metadata:
   author: scalefree
   upstream: ScalefreeCOM/datavault4dbt-agent-skills@578a053

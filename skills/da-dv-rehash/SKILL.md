@@ -1,6 +1,6 @@
 ---
 name: da-dv-rehash
-description: Recalculates hashkeys and hashdiffs across an existing raw vault with datavault4dbt's rehashing macros after a change to the hash algorithm, datatype, trimming, or case sensitivity, including the v1→v2.0.0 upgrade. Use when changing hash global variables, migrating hash logic, or upgrading datavault4dbt without dropping history. Data Vault branch of the da-skills pipeline, on demand after a change of hash settings. Keywords: datavault4dbt, rehash, hash algorithm, hashkey migration, hashdiff, upgrade.
+description: "Recalculates hashkeys and hashdiffs across an existing raw vault with datavault4dbt's rehashing macros after a change to the hash algorithm, datatype, trimming, or case sensitivity, including the v1→v2.0.0 upgrade. Use when changing hash global variables, migrating hash logic, or upgrading datavault4dbt without dropping history. Data Vault branch of the da-skills pipeline, on demand after a change of hash settings. Keywords: datavault4dbt, rehash, hash algorithm, hashkey migration, hashdiff, upgrade."
 metadata:
   author: scalefree
   upstream: ScalefreeCOM/datavault4dbt-agent-skills@578a053

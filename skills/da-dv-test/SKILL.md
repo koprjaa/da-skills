@@ -1,6 +1,6 @@
 ---
 name: da-dv-test
-description: Adds Data Vault 2 technical tests to a datavault4dbt project: hashkey uniqueness and not-null, link-to-hub referential integrity, and satellite key+load-date uniqueness, as dbt soft-constraint tests in YAML. Use when adding or reviewing tests for hubs, links, or satellites, or validating raw vault integrity. Data Vault branch of the da-skills pipeline: after da-dv-build. Keywords: datavault4dbt, dbt tests, hashkey uniqueness, referential integrity, satellite tests, raw vault tests.
+description: "Adds Data Vault 2 technical tests to a datavault4dbt project: hashkey uniqueness and not-null, link-to-hub referential integrity, and satellite key+load-date uniqueness, as dbt soft-constraint tests in YAML. Use when adding or reviewing tests for hubs, links, or satellites, or validating raw vault integrity. Data Vault branch of the da-skills pipeline: after da-dv-build. Keywords: datavault4dbt, dbt tests, hashkey uniqueness, referential integrity, satellite tests, raw vault tests."
 metadata:
   author: scalefree
   upstream: ScalefreeCOM/datavault4dbt-agent-skills@578a053

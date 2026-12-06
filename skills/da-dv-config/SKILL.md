@@ -1,6 +1,6 @@
 ---
 name: da-dv-config
-description: Installs and configures the datavault4dbt package in a dbt project: packages.yml, copying the global vars into dbt_project.yml, hash and naming settings, and per-adapter setup. Use when setting up datavault4dbt, installing the package, changing hash/naming global variables, or adapting configuration for a specific warehouse (Snowflake, BigQuery, Redshift, etc.). Data Vault branch of the da-skills pipeline: after da-data-vault, before da-dv-build. Keywords: datavault4dbt, dbt, packages.yml, global variables, hash configuration, Data Vault setup, adapter.
+description: "Installs and configures the datavault4dbt package in a dbt project: packages.yml, copying the global vars into dbt_project.yml, hash and naming settings, and per-adapter setup. Use when setting up datavault4dbt, installing the package, changing hash/naming global variables, or adapting configuration for a specific warehouse (Snowflake, BigQuery, Redshift, etc.). Data Vault branch of the da-skills pipeline: after da-data-vault, before da-dv-build. Keywords: datavault4dbt, dbt, packages.yml, global variables, hash configuration, Data Vault setup, adapter."
 metadata:
   author: scalefree
   upstream: ScalefreeCOM/datavault4dbt-agent-skills@578a053
