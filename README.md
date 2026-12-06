@@ -7,7 +7,7 @@ Claude Code skills for designing or reviewing a data architecture.
 
 Based on the course 4IT419 Data Solution Architectures at Prague University of Economics and Business.
 
-## Skills
+## What it does
 
 To design from scratch, start with `da-context`. To check an existing solution, start with `da-review`. Then follow the order below.
 
