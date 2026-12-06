@@ -2,8 +2,8 @@
 
 Claude Code skills for designing or reviewing a data architecture.
 
-[![ci](https://github.com/koprjaa/da-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/koprjaa/da-skills/actions/workflows/ci.yml)
-![license](https://img.shields.io/badge/license-AGPL--3.0-A31F34?style=flat-square)
+[![CI](https://github.com/koprjaa/da-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/koprjaa/da-skills/actions/workflows/ci.yml)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-A31F34?style=flat-square)](LICENSE)
 
 Based on the course 4IT419 Data Solution Architectures at Prague University of Economics and Business.
 
