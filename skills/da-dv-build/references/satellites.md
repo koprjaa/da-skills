@@ -31,7 +31,7 @@ satellite per source) and often by rate of change or sensitivity. The standard p
 {%- set yaml_metadata -%}
 parent_hashkey: 'hk_account_h'
 src_hashdiff: 'hd_account_s'
-src_payload: [name, address, phone, email]   -- must equal the hashdiff inputs in staging
+src_payload: [name, address, phone, email]   # must equal the hashdiff inputs in staging
 source_model: 'stg_account'
 {%- endset -%}
 {{ datavault4dbt.sat_v0(yaml_metadata=yaml_metadata) }}

@@ -74,11 +74,11 @@ This skill covers *building* models. For adjacent tasks, hand off to the dedicat
 {%- set yaml_metadata -%}
 source_model: 'src_account'
 ldts: 'LOAD_DATE'
-rsrc: '!SAP.account'                 -- static string literal: prefix with !
+rsrc: '!SAP.account'                 # static string literal: prefix with !
 hashed_columns:
-    hk_account_h:                    -- hub hashkey = business key(s)
+    hk_account_h:                    # hub hashkey = business key(s)
         - account_id
-    hd_account_s:                    -- satellite hashdiff = all payload attributes
+    hd_account_s:                    # satellite hashdiff = all payload attributes
         is_hashdiff: true
         columns: [name, city, status]
 {%- endset -%}

@@ -299,3 +299,43 @@ fn a_skill_names_its_place_in_the_pipeline() {
         .collect();
     assert_all("no pipeline reference", bad);
 }
+
+/// Every Markdown file under skills/, references included.
+fn markdown_files(dir: &Path) -> Vec<PathBuf> {
+    let mut out = Vec::new();
+    for entry in fs::read_dir(dir).unwrap().filter_map(Result::ok) {
+        let path = entry.path();
+        if path.is_dir() {
+            out.extend(markdown_files(&path));
+        } else if path.extension().is_some_and(|e| e == "md") {
+            out.push(path);
+        }
+    }
+    out
+}
+
+/// The body of a `{% set x %}…{% endset %}` block goes to `fromyaml`, so a SQL `--` comment inside it is
+/// a YAML syntax error and the model does not compile.
+#[test]
+fn yaml_metadata_examples_have_no_sql_comments() {
+    let mut bad = Vec::new();
+    for path in markdown_files(&skills_dir()) {
+        let text = fs::read_to_string(&path).unwrap().replace("\r\n", "\n");
+        let mut in_set = false;
+        for (i, line) in text.lines().enumerate() {
+            let t = line.trim();
+            if t.starts_with("{%") && t.contains(" set ") && !t.contains('=') && t.ends_with("%}") {
+                in_set = true;
+            } else if t.contains("endset") {
+                in_set = false;
+            } else if in_set && line.contains("--") {
+                bad.push(format!(
+                    "{}:{}",
+                    path.strip_prefix(skills_dir()).unwrap().display(),
+                    i + 1
+                ));
+            }
+        }
+    }
+    assert_all("SQL comment inside a YAML set block", bad);
+}
