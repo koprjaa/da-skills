@@ -43,7 +43,8 @@ dbt run-operation rehash_single_hub --args '{
     hub: customer_h,
     hashkey: HK_CUSTOMER_H,
     business_keys: C_CUSTKEY,
-    overwrite_hash_values: true
+    overwrite_hash_values: true,
+    drop_old_values: false
 }'
 ```
 

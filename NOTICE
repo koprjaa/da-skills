@@ -17,6 +17,8 @@ Changes made to the adapted files:
 - da-dv-build: added a paragraph pointing to da-data-vault as the source of the design.
 - da-dv-build: comments inside the YAML metadata examples changed from `--` to `#`, because `--` is a
   YAML syntax error there.
+- da-dv-rehash: the single-hub example sets `drop_old_values: false`, as the safe workflow in the same
+  skill requires; the macro defaults to true.
 
 The macro names, parameters and defaults described in those skills are unchanged and come from the
 datavault4dbt package (https://github.com/ScalefreeCOM/datavault4dbt, Apache License 2.0).

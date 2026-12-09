@@ -339,3 +339,23 @@ fn yaml_metadata_examples_have_no_sql_comments() {
     }
     assert_all("SQL comment inside a YAML set block", bad);
 }
+
+/// The skill's own safe workflow keeps the `_deprecated` columns until validation. The macros default
+/// `drop_old_values` to true, and on BigQuery, Databricks, Fabric Spark and Oracle that drops them at once.
+#[test]
+fn rehash_examples_keep_the_old_hash_columns() {
+    let text = fs::read_to_string(skills_dir().join("da-dv-rehash").join("SKILL.md")).unwrap();
+    let bad: Vec<String> = text
+        .split("```")
+        .skip(1)
+        .step_by(2)
+        .filter(|block| {
+            block.contains("run-operation rehash_") || block.contains("datavault4dbt.rehash_")
+        })
+        .filter(|block| {
+            !block.contains("drop_old_values: false") && !block.contains("drop_old_values=false")
+        })
+        .map(|block| block.lines().nth(1).unwrap_or_default().trim().to_owned())
+        .collect();
+    assert_all("rehash example without drop_old_values false", bad);
+}
